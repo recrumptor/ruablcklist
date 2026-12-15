@@ -27,6 +27,7 @@ nftset=/deepmind.com/4#ip#r#d
 nftset=/deepmind.google/4#ip#r#d
 nftset=/flow.google/4#ip#r#d
 nftset=/flow.google.com/4#ip#r#d
+nftset=/g.ai/4#ip#r#d
 nftset=/geller-pa.googleapis.com/4#ip#r#d
 nftset=/gemini.google/4#ip#r#d
 nftset=/gemini.google.com/4#ip#r#d
